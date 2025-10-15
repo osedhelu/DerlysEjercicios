@@ -1,0 +1,28 @@
+[flake8]
+# Configuración de flake8 para el proyecto
+
+# Seleccionar solo estos errores específicos
+select = E123,W456
+
+# Habilitar extensiones
+enable-extensions = H111
+
+# Longitud máxima de línea (opcional)
+max-line-length = 88
+
+# Excluir carpetas (opcional)
+exclude = 
+    .git,
+    __pycache__,
+    .venv,
+    venv,
+    build,
+    dist,
+    *.egg-info
+
+# Mostrar el código fuente de cada error
+show-source = True
+
+# Contar errores al final
+count = True
+
